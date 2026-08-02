@@ -1,0 +1,33 @@
+{
+  "name": "content-stack",
+  "version": "1.0.0",
+  "description": "Universal content stack that can connect to any system including Salesforce Commerce Cloud",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "content",
+    "cms",
+    "connector",
+    "salesforce",
+    "sfcc",
+    "commerce-cloud",
+    "api",
+    "integration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.1.2",
+    "axios": "^1.19.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.12",
+    "typescript": "^5.4.5"
+  }
+}
